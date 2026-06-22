@@ -1,0 +1,24 @@
+NETFLIX HIT :👇
+
+Country: BR
+Plan: Premium
+Next Billing: UNKNOWN
+Payment: UNKNOWN
+Quality: UHD
+Streams: 1
+Price: N/A
+Profiles (1): xinh và nhiều tiền
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	FALSE	1783968225	OptanonAlertBoxClosed	2025-07-13T18:43:45.891Z
+.netflix.com	TRUE	/	FALSE	1789959243	nfvdid	BQFmAAEBEGEX9xDvvR5nYibe74on2aFgynuERaJFNkT6fe3Koxojmhug3scA3bDsNBJOOSzRc5Ks-l3pwU-p6JTHYKJezBkxCT3tQW8VNlyd6UaBGLqtot-K8lYSrMCg8uq1dU9wLiOiNYsCrQRqKzyHGjjpfoB6
+.netflix.com	TRUE	/	TRUE	1801976619	NetflixId	ct%3DBgjHlOvcAxLoAzzbAL8TSZXmJ3zoKp2wnSw91SjaGTIj1ePROKSLhpB-kLXN3PkPG39tNchDOQX8o876ANOZyM03A_az2Se5QpBCoDRV75w7ctDQKBnBFrdFevoTkyaqMldSqZVF0AZBefQqCl7WqekcX63EoIT7fALHkxxQ3guQP0kPr1LIhss7JvjtH7h7m35b2d55vTLtVigs329Vl1aUIrW2q-CbKImYrS2erTATtXJjtT4UsQ9jHunvV6PY2IhV1jmzN8Olr92U2hhRO2ib31ySpDKDX8N7VbqBNXpF8i6B7eC1Z0DFgoM7Se4P5_OpeffrAWDXt_Qm15EMzop3PK1KqiQ7btATXB5k-rlCYvUtke3KFKrNa2bqLKqph2UpDI56sEPjGisImbw0SDstII_BqDaXQPRYuAQrqs0vImt0Fbnhlm_kR6mX0ZEk7bM5E0JnfJYuAfUtEDI2dcNVjQ8_uc9JQy38A91X2Epx_4xmePWJJeHzXl7dF7kU_Hn3v0KyqQLMqKOc5d57ltjhtj6fFTTH23Z1YGBXIoFBGfw4wPunt5a36-tZm-wmiR2Wj2EfX4tIDGVb7eRESbhwttjXOc_TxFc8bhTzTpUVYUdPeVe2KQ7RRh0Cjk78grtzEgoXbZK3lgbQUjSWbQrzGAYiDgoMEtPWt2yktQiks4dY%26ch%3DAQEAEAABABTS4yLAl2rHn406aaiteYTY73uygwntzzQ.%26v%3D3%26pg%3DPJMEGKA6WRBFBLKXROLDQQEURA
+.netflix.com	TRUE	/	FALSE	1801976619	OptanonConsent	isGpcEnabled=0&datestamp=Sat+Feb+07+2026+02%3A03%3A39+GMT-0300+(Hora+padr%C3%A3o+de+Bras%C3%ADlia)&version=202512.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=e7d4b822-d2a8-417b-8bed-808dfebcecc2&interactionCount=3&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&intType=3&geolocation=BR%3BBA&AwaitingReconsent=false
+.netflix.com	TRUE	/	TRUE	1801976619	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABRFkJDjKNZcXfnLMP-4XUs6q5MEGEgtivE.%26dt%3D1770440629511
+.netflix.com	TRUE	/	FALSE	1778216614	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1778216614	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1778216614	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Atrue%7D%7D

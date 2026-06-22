@@ -1,0 +1,24 @@
+NETFLIX HIT :👇
+
+Country: BR
+Plan: Premium
+Next Billing: July 5, 2026
+Payment: CC
+Quality: UHD
+Streams: 4
+Price: R$59.90
+Extra Member: Yes
+Profiles (3): Mateus, Sala, Infantil
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	FALSE	1792119217	OptanonAlertBoxClosed	2025-10-16T02:53:37.672Z
+.netflix.com	TRUE	/	FALSE	1792119241	OptanonConsent	isGpcEnabled=0&datestamp=Wed+Oct+15+2025+22%3A54%3A01+GMT-0400+(Hor%C3%A1rio+Padr%C3%A3o+do+Amazonas)&version=202508.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=2236e0aa-af3a-40b5-9bbd-922d63499f03&interactionCount=2&isAnonUser=1&landingPath=NotLandingPage&AwaitingReconsent=false&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&intType=3&geolocation=BR%3BRO
+.netflix.com	TRUE	/	FALSE	1768359241	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1768359241	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1792119240	nfvdid	BQFmAAEBEPE3ydo3_XTcbM0Hu_kXaJpghaY-RuUhRntUu37rOA3CRyIjfZ4i7KJNs6G9LrLsNYHLU3ywunO7-IMBkL21kDCfwaYiZUxVoDzZApl29bgnXpV60wbfQD3tjJQmngqXZQ03tY0edKmkfK7CT0A28ILv
+.netflix.com	TRUE	/	TRUE	1794451341	NetflixId	ct%3DBgjHlOvcAxKcA91TUYuzr7sbUCgMjdkjM6BuA1iZP1gb5tdsT8FW-BYxk7mvHIlLX88kGswDKznf3olxLW15uLc5EPAo0bsFN_0EA3Mg07w_3Luhul26KIiFHrJlL4oBAfsAgB6iZj1NYmECKPOR4esilQ0uJC0wIGkdKq3EUbAx1ZWGH3f0qske4K6f4mCL99wMPC_K2obTw-adICJgH77Dxt3WAW82wKbw6RjNyPuckGRikmHqSbua1fuNhQkHFO0aJM9SXHJjCuxLHUf4zcKTgezOWASItbztr9_Q5j3fEC77604H5cGBnSWSl9V6Z0T8tBaSZ-nprX3cUOhOqb7S2TNhWVVQJDs5Y6TINu1qPmDLSx-E6JfqrTyfMHvMpwkl9LEZaqM4cihsjxWKhf8aJRpjjR8kEgSUzUmcwLPoyDhUaBI-uod5ooiVZhR-3y-6M61Qy5Y358bU9Su6aQw1LEPRpX4F23wU1i8pqOZpjSKikYmrSleoISgROsBXXt75ICn1tDO9rjW_XIpkIyQFqe9eRvn7HItgFFGifeho7Rnn_l4YBiIOCgwSd5I79QnyQs1WCus.%26ch%3DAQEAEAABABSG2F0xJU9z1rZaiqmwoKTSOoPPSdDVK9U.%26v%3D3%26pg%3D7KHOO5MAQVB4JAPG2HK3XVPCQM
+.netflix.com	TRUE	/	TRUE	1794451341	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABTCPrpnhrpkLYvg1ufcXr--rLubKcFNJQ8.%26dt%3D1762915341544
